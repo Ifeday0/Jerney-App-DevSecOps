@@ -50,7 +50,7 @@ flowchart LR
 
 ## ☁️ AWS Infrastructure Architecture
 
-Terraform provisions the AWS network, EKS cluster, and supporting resources. The environment uses a VPC spanning three Availability Zones, with public and private subnet tiers. The diagram below restores the more detailed infrastructure view from the original README.
+Terraform provisions the AWS network, EKS cluster, and supporting resources. The environment uses a VPC spanning three Availability Zones, with public and private subnet tiers.
 
 ```mermaid
 flowchart TB
