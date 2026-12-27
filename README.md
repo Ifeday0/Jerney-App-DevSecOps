@@ -178,7 +178,7 @@ The Kubernetes resources are packaged in the `helm/jerney` chart. Argo CD uses t
 
 ## 🌐 Public access and HTTPS
 
-The application was made available at **[https://jerney.ifecloudevopsmaster.online]**.
+The application was made available at **https://jerney.ifecloudevopsmaster.online**.
 
 Traffic follows this path:
 
